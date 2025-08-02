@@ -237,4 +237,4 @@ except ArgumentConflict:
 
 ## 🎯 Next Steps
 
-Once installation is complete, proceed to the [Usage Guide](usage.md) to learn how to use Requirement Loader in your applications.
+Once installation is complete, proceed to the [Usage Guide](usage) to learn how to use Requirement Loader in your applications.
