@@ -22,8 +22,8 @@ Requirement Loader is a Python library that automatically fetches and installs P
 
 ## 📚 Documentation Structure
 
-- **[Installation](installation)** - How to install and set up Requirement Loader
-- **[Usage](usage)** - Complete usage guide with examples and best practices
+- **[Installation](installation.md)** - How to install and set up Requirement Loader
+- **[Usage](usage.md)** - Complete usage guide with examples and best practices
 
 ## 🔧 Quick Start
 
@@ -44,7 +44,7 @@ manual_loader = RequirementLoader(
 )
 
 # Trigger manual updates when needed
-manual_loader.update(reload=True, manual_update=True)
+manual_loader.update(reload=True)
 ```
 
 ## 📝 Version Information
