@@ -10,7 +10,7 @@ This comprehensive guide covers all aspects of using Requirement Loader in your 
 4. [Advanced Usage](#advanced-usage)
 5. [Error Handling](#error-handling)
 6. [Best Practices](#best-practices)
-7. [Examples](#examples)
+7. [Examples](#📝-Examples)
 
 ## 🚀 Basic Usage
 
